@@ -29,3 +29,8 @@ The public repository contains a static portfolio page. It describes a “Cybers
 ## Exploring
 
 Practical, responsible AI support for security analysis and investigation is an area of interest—not a claim of a published AI product.
+
+
+## Whatever Digi Studio Co
+- Gumroad: https://whateverdigistudioco.gumroad.com
+- Etsy: https://whateverdigistudioco.etsy.com
