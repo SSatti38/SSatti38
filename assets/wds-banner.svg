@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Whatever Digi Studio Co — Every niche, one studio">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#16203A"/>
+      <stop offset="55%" stop-color="#0A0E18"/>
+      <stop offset="100%" stop-color="#05070D"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B9924C"/>
+      <stop offset="50%" stop-color="#F0D9A0"/>
+      <stop offset="100%" stop-color="#D9B96F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+  <rect x="24" y="24" width="1152" height="312" fill="none" stroke="#6B5A34" stroke-width="1"/>
+  <!-- WDS seal -->
+  <g transform="translate(600,78)">
+    <circle r="34" fill="#070A12" stroke="url(#gold)" stroke-width="2"/>
+    <circle r="27" fill="none" stroke="#2F6FED" stroke-opacity="0.45" stroke-width="1"/>
+    <text y="7" text-anchor="middle" font-family="Georgia, 'Playfair Display', 'Times New Roman', serif" font-size="19" letter-spacing="2" fill="#D9B96F">WDS</text>
+  </g>
+  <text x="600" y="158" text-anchor="middle" font-family="Georgia, 'Playfair Display', 'Times New Roman', serif" font-size="44" letter-spacing="6">
+    <tspan fill="#F5F0E4">WHATEVER</tspan><tspan fill="#D9B96F"> DIGI STUDIO CO</tspan>
+  </text>
+  <line x1="420" y1="182" x2="780" y2="182" stroke="url(#gold)" stroke-width="1.5"/>
+  <text x="600" y="212" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="5" fill="#D9B96F">EVERY NICHE, ONE STUDIO</text>
+  <text x="600" y="262" text-anchor="middle" font-family="Georgia, 'Playfair Display', 'Times New Roman', serif" font-size="30" fill="#F5F0E4">Digital products that help you <tspan font-style="italic" fill="#D9B96F">create, learn &amp; grow.</tspan></text>
+  <text x="600" y="306" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#A8A29A">SS — SOC Analyst &amp; AI Enthusiast · Dubai</text>
+</svg>
