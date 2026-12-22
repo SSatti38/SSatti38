@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Core skill focus areas">
+  <title>Core skill focus areas — Salahuddin Satti</title>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A78BFA;#22D3EE" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#A78BFA">
+        <animate attributeName="stop-color" values="#A78BFA;#22D3EE;#A78BFA" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="898" height="468" rx="18"/></clipPath>
+    <style>
+      .title { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; fill: #E6EDF3; }
+      .label { font-family: 'Fira Code', Consolas, monospace; font-size: 16px; fill: #CBD5E1; }
+      .note { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 13px; fill: #7C8AA0; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="900" height="470" fill="#0B0E14"/>
+    <text x="44" y="48" class="title">Core Focus Areas</text>
+    <rect x="44" y="62" width="120" height="3" rx="1.5" fill="url(#bar)"/>
+
+    <!-- row template: label y, track y = label+10, bar width of 812 max -->
+    <g>
+      <text x="44" y="104" class="label">CCTV / NVR / VMS &amp; Physical Security</text>
+      <rect x="44" y="114" width="812" height="13" rx="6.5" fill="#1B2233"/>
+      <rect x="44" y="114" width="0" height="13" rx="6.5" fill="url(#bar)">
+        <animate attributeName="width" from="0" to="763" dur="1.5s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" values="0;763"/>
+      </rect>
+    </g>
+    <g>
+      <text x="44" y="156" class="label">SOC Alert Triage</text>
+      <rect x="44" y="166" width="812" height="13" rx="6.5" fill="#1B2233"/>
+      <rect x="44" y="166" width="0" height="13" rx="6.5" fill="url(#bar)">
+        <animate attributeName="width" dur="1.5s" begin="0.25s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" values="0;747"/>
+      </rect>
+    </g>
+    <g>
+      <text x="44" y="208" class="label">Phishing Analysis</text>
+      <rect x="44" y="218" width="812" height="13" rx="6.5" fill="#1B2233"/>
+      <rect x="44" y="218" width="0" height="13" rx="6.5" fill="url(#bar)">
+        <animate attributeName="width" dur="1.5s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" values="0;731"/>
+      </rect>
+    </g>
+    <g>
+      <text x="44" y="260" class="label">Log Analysis / SIEM</text>
+      <rect x="44" y="270" width="812" height="13" rx="6.5" fill="#1B2233"/>
+      <rect x="44" y="270" width="0" height="13" rx="6.5" fill="url(#bar)">
+        <animate attributeName="width" dur="1.5s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" values="0;714"/>
+      </rect>
+    </g>
+    <g>
+      <text x="44" y="312" class="label">Incident Response &amp; IOC / Threat Intel</text>
+      <rect x="44" y="322" width="812" height="13" rx="6.5" fill="#1B2233"/>
+      <rect x="44" y="322" width="0" height="13" rx="6.5" fill="url(#bar)">
+        <animate attributeName="width" dur="1.5s" begin="0.7s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" values="0;690"/>
+      </rect>
+    </g>
+    <g>
+      <text x="44" y="364" class="label">Networking — TCP/IP · DNS · Firewalls · NAC</text>
+      <rect x="44" y="374" width="812" height="13" rx="6.5" fill="#1B2233"/>
+      <rect x="44" y="374" width="0" height="13" rx="6.5" fill="url(#bar)">
+        <animate attributeName="width" dur="1.5s" begin="0.85s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" values="0;666"/>
+      </rect>
+    </g>
+    <g>
+      <text x="44" y="416" class="label">Python &amp; AI-Assisted Security Automation</text>
+      <rect x="44" y="426" width="812" height="13" rx="6.5" fill="#1B2233"/>
+      <rect x="44" y="426" width="0" height="13" rx="6.5" fill="url(#bar)">
+        <animate attributeName="width" dur="1.5s" begin="1s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1" keyTimes="0;1" values="0;642"/>
+      </rect>
+    </g>
+
+    <!-- travelling shine -->
+    <rect x="-220" y="100" width="200" height="350" fill="url(#shine)" opacity="0.5">
+      <animate attributeName="x" values="-220;940" dur="5.5s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="898" height="468" rx="18" fill="none" stroke="#22304A" stroke-width="1.5"/>
+</svg>

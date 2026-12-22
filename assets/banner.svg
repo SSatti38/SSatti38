@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Salahuddin Satti — SOC Surveillance and Infrastructure Analyst, Dubai, UAE">
+  <title>Salahuddin Satti — SOC Surveillance &amp; Infrastructure Analyst — Dubai, UAE</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0E14"/>
+      <stop offset="0.55" stop-color="#0D1220"/>
+      <stop offset="1" stop-color="#11101F"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A78BFA;#22D3EE" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#818CF8">
+        <animate attributeName="stop-color" values="#818CF8;#22D3EE;#818CF8" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#A78BFA">
+        <animate attributeName="stop-color" values="#A78BFA;#22D3EE;#A78BFA" dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#E6EDF3" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip"><rect x="2" y="2" width="1196" height="416" rx="24"/></clipPath>
+    <style>
+      .name { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 64px; font-weight: 800; letter-spacing: 1px; }
+      .kicker { font-family: 'Fira Code', Consolas, monospace; font-size: 16px; letter-spacing: 5px; fill: #94A3B8; }
+      .role { font-family: 'Fira Code', Consolas, monospace; font-size: 27px; font-weight: 600; fill: #E6EDF3; opacity: 0; }
+      .sub { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; font-size: 19px; fill: #A8B3C5; }
+      .meta { font-family: 'Fira Code', Consolas, monospace; font-size: 16px; fill: #CBD5E1; }
+      .r1 { animation: cycle 12s linear infinite; }
+      .r2 { animation: cycle 12s linear infinite; animation-delay: 3s; }
+      .r3 { animation: cycle 12s linear infinite; animation-delay: 6s; }
+      .r4 { animation: cycle 12s linear infinite; animation-delay: 9s; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(14px); }
+        4% { opacity: 1; transform: translateY(0); }
+        21% { opacity: 1; transform: translateY(0); }
+        25% { opacity: 0; transform: translateY(-14px); }
+        100% { opacity: 0; transform: translateY(-14px); }
+      }
+      .fadein { animation: fadein 1.4s ease-out both; }
+      @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="420" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#grid)"/>
+    <circle cx="1050" cy="40" r="340" fill="url(#glowViolet)">
+      <animate attributeName="cx" values="1050;960;1050" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.65;1" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="400" r="320" fill="url(#glowCyan)">
+      <animate attributeName="cx" values="90;180;90" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="13s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- animated circuit traces -->
+    <g fill="none" stroke="url(#accent)" stroke-width="1.6" stroke-opacity="0.5" stroke-dasharray="7 9">
+      <path d="M840 330 H960 V270 H1120">
+        <animate attributeName="stroke-dashoffset" values="160;0" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M880 90 H1000 V150 H1140">
+        <animate attributeName="stroke-dashoffset" values="0;160" dur="7s" repeatCount="indefinite"/>
+      </path>
+      <path d="M60 70 H190 V120">
+        <animate attributeName="stroke-dashoffset" values="120;0" dur="8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g fill="#22D3EE">
+      <circle cx="1120" cy="270" r="4"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="1140" cy="150" r="4" fill="#A78BFA"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="190" cy="120" r="4"><animate attributeName="opacity" values="1;0.3;1" dur="3.2s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- scanning line -->
+    <rect x="0" y="0" width="3" height="420" fill="#22D3EE" opacity="0.16">
+      <animate attributeName="x" values="-10;1210" dur="9s" repeatCount="indefinite"/>
+    </rect>
+
+    <g class="fadein">
+      <text x="72" y="88" class="kicker">SECURITY OPERATIONS · INFRASTRUCTURE · AUTOMATION</text>
+      <text x="70" y="168" class="name" fill="url(#accent)">Salahuddin Satti</text>
+
+      <g>
+        <text x="74" y="222" class="role r1">SOC Surveillance &amp; Infrastructure Analyst</text>
+        <text x="74" y="222" class="role r2">Alert Triage · Log Analysis · SIEM</text>
+        <text x="74" y="222" class="role r3">CCTV / VMS &amp; Physical Security</text>
+        <text x="74" y="222" class="role r4">AI-Assisted Security Automation</text>
+      </g>
+
+      <rect x="74" y="246" width="180" height="4" rx="2" fill="url(#accent)">
+        <animate attributeName="width" values="180;340;180" dur="7s" repeatCount="indefinite"/>
+      </rect>
+
+      <text x="74" y="292" class="sub">4+ years across SOC operations, infrastructure security, and surveillance systems.</text>
+
+      <!-- status + location -->
+      <circle cx="86" cy="338" r="7" fill="#22D3EE">
+        <animate attributeName="r" values="6;8.5;6" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.55;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="86" cy="338" r="7" fill="none" stroke="#22D3EE" stroke-width="1.5">
+        <animate attributeName="r" values="8;20" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="108" y="344" class="meta">Dubai, UAE</text>
+      <text x="232" y="344" class="meta" fill="#64748B">|</text>
+      <text x="256" y="344" class="meta">English C1 · Urdu / Punjabi native</text>
+    </g>
+  </g>
+  <rect x="2" y="2" width="1196" height="416" rx="24" fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.65"/>
+</svg>
