@@ -15,6 +15,8 @@
 
 </div>
 
+> **SOC analyst in Dubai building practical security toolkits.** Start free: [Phishing Investigation Checklist](https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist) · Full library: [Gumroad store](https://whateverdigistudioco.gumroad.com) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
+
 <img src="./assets/divider.svg" alt="" width="100%" />
 
 ## About
@@ -118,3 +120,13 @@ My work sits where digital and physical security meet: triaging alerts and analy
 <sub>Security operations, surveillance infrastructure, and practical automation — built in the open.</sub>
 
 </div>
+
+<!-- ssatti-funnel -->
+---
+
+## 🛡️ More from Salahuddin Satti — SOC Analyst, Dubai
+
+- **Free:** [Phishing Investigation Checklist — 1-page SOC triage card](https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist) ($0, instant download)
+- **Digital products:** [SOC toolkits, playbooks & bundles on Gumroad](https://whateverdigistudioco.gumroad.com) — the paid library goes deeper than the free checklist: full playbooks, templates, and AI-assisted SOC workflows.
+- **Portfolio:** [ssatti38.github.io/Salahuddin-Satti-Portfolio-IT](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
+- **GitHub:** [@SSatti38](https://github.com/SSatti38) · **LinkedIn:** [Salahuddin Satti](https://www.linkedin.com/in/salahuddin-satti-308321147)
