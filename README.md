@@ -15,7 +15,7 @@
 
 </div>
 
-> **SOC analyst in Dubai building practical security toolkits.** Start free: [Phishing Investigation Checklist](https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist) · Full library: [Gumroad store](https://whateverdigistudioco.gumroad.com) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
+> **Cybersecurity professional building practical security toolkits.** Start free: [Phishing Investigation Checklist](https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist) · Full library: [Gumroad store](https://whateverdigistudioco.gumroad.com) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
