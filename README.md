@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Salahuddin Satti — SOC Surveillance and Infrastructure Analyst, Dubai, UAE" width="100%" />
+<img src="./assets/banner.svg" alt="Salahuddin Satti — SOC Analyst · Cybersecurity" width="100%" />
 
 <br/>
 
 <a href="https://www.linkedin.com/in/salahuddin-satti-308321147"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B0E14?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
 <a href="https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/"><img src="https://img.shields.io/badge/Portfolio-Visit-0B0E14?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Portfolio" /></a>
 <a href="mailto:salahuddin.satti1798@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B0E14?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Dubai-UAE-0B0E14?style=for-the-badge&logo=googlemaps&logoColor=A78BFA" alt="Dubai, UAE" />
 
 <br/><br/>
 
@@ -21,12 +20,12 @@
 
 ## About
 
-I'm **Salahuddin Satti**, a SOC Surveillance & Infrastructure Analyst based in **Dubai, UAE**, with **4+ years** across security operations, infrastructure security, and surveillance systems.
+I'm **Salahuddin Satti**, a SOC Surveillance & Infrastructure Analyst with **4+ years** across security operations, infrastructure security, and surveillance systems.
 
 My work sits where digital and physical security meet: triaging alerts and analysing logs on one side, and keeping IP camera, NVR, and VMS estates healthy and accountable on the other. I build small, practical tools — mostly Python — that make triage, phishing analysis, and incident documentation faster and more consistent, and I use AI-assisted workflows to support (not replace) analyst judgement.
 
-- **Currently:** SOC Surveillance & Infrastructure Analyst at a confidential corporate site in Dubai (Oct 2023 – present)
-- **Background:** infrastructure security team leadership, IT support, and remote security supervision across the UAE, Pakistan, and the UK
+- **Currently:** SOC Surveillance & Infrastructure Analyst (Oct 2023 – present)
+- **Background:** infrastructure security team leadership, IT support, and remote security supervision across Pakistan and the UK
 - **Languages:** English (C1) · Urdu / Punjabi (native)
 - **Portfolio:** [ssatti38.github.io](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/) · **Digital products:** [Gumroad](https://whateverdigistudioco.gumroad.com)
 
@@ -81,16 +80,16 @@ My work sits where digital and physical security meet: triaging alerts and analy
 
 | Period | Role | Organisation |
 |---|---|---|
-| Oct 2023 – Present | SOC Surveillance & Infrastructure Analyst | Confidential corporate site, Dubai |
+| Oct 2023 – Present | SOC Surveillance & Infrastructure Analyst | Confidential site |
 | Aug 2022 – Oct 2023 | Infrastructure Security Specialist & Team Lead | Transguard Group |
 | Feb 2022 – Feb 2023 | Junior IT Specialist | Nestlé Pakistan |
 | Jun – Dec 2021 | Remote Security Supervisor | Nationwide Security (UK, remote) |
 
 ## Certifications & Education
 
-- 🎓 **B.Sc. Computer Science** — PMAS Arid Agriculture University (attested: HEC / MOFA / UAE)
+- 🎓 **B.Sc. Computer Science** — PMAS Arid Agriculture University (attested: HEC / MOFA)
 - 🎓 **PG Certificate in Cybersecurity** — Air University, Islamabad
-- 🎥 **SIRA CCTV Operator License** — Dubai
+- 🎥 **SIRA CCTV Operator License**
 - 🔥 **Fire & Safety training**
 - 💻 **Complete Cyber Security Course** (Nathan House) — Udemy
 
@@ -113,7 +112,7 @@ My work sits where digital and physical security meet: triaging alerts and analy
 
 <div align="center">
 
-**Salahuddin Satti** · Dubai, UAE
+**Salahuddin Satti** · SOC Analyst · Cybersecurity
 
 [LinkedIn](https://www.linkedin.com/in/salahuddin-satti-308321147) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/) · [Digital products](https://whateverdigistudioco.gumroad.com) · [salahuddin.satti1798@gmail.com](mailto:salahuddin.satti1798@gmail.com)
 
@@ -124,9 +123,10 @@ My work sits where digital and physical security meet: triaging alerts and analy
 <!-- ssatti-funnel -->
 ---
 
-## 🛡️ More from Salahuddin Satti — SOC Analyst, Dubai
+## 🛡️ More from Salahuddin Satti — SOC Analyst
 
 - **Free:** [Phishing Investigation Checklist — 1-page SOC triage card](https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist) ($0, instant download)
 - **Digital products:** [SOC toolkits, playbooks & bundles on Gumroad](https://whateverdigistudioco.gumroad.com) — the paid library goes deeper than the free checklist: full playbooks, templates, and AI-assisted SOC workflows.
 - **Portfolio:** [ssatti38.github.io/Salahuddin-Satti-Portfolio-IT](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
 - **GitHub:** [@SSatti38](https://github.com/SSatti38) · **LinkedIn:** [Salahuddin Satti](https://www.linkedin.com/in/salahuddin-satti-308321147)
+
