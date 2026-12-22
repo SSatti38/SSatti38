@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Salahuddin Satti — SOC Surveillance and Infrastructure Analyst, Dubai, UAE">
-  <title>Salahuddin Satti — SOC Surveillance &amp; Infrastructure Analyst — Dubai, UAE</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Salahuddin Satti — SOC Analyst · Cybersecurity">
+  <title>Salahuddin Satti — SOC Analyst · Cybersecurity</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B0E14"/>
@@ -103,7 +103,7 @@
 
       <text x="74" y="292" class="sub">4+ years across SOC operations, infrastructure security, and surveillance systems.</text>
 
-      <!-- status + location -->
+      <!-- status -->
       <circle cx="86" cy="338" r="7" fill="#22D3EE">
         <animate attributeName="r" values="6;8.5;6" dur="1.8s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="1;0.55;1" dur="1.8s" repeatCount="indefinite"/>
@@ -112,10 +112,11 @@
         <animate attributeName="r" values="8;20" dur="1.8s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.7;0" dur="1.8s" repeatCount="indefinite"/>
       </circle>
-      <text x="108" y="344" class="meta">Dubai, UAE</text>
-      <text x="232" y="344" class="meta" fill="#64748B">|</text>
-      <text x="256" y="344" class="meta">English C1 · Urdu / Punjabi native</text>
+      <text x="108" y="344" class="meta">Building in public</text>
+      <text x="268" y="344" class="meta" fill="#64748B">|</text>
+      <text x="292" y="344" class="meta">English C1 · Urdu / Punjabi native</text>
     </g>
   </g>
   <rect x="2" y="2" width="1196" height="416" rx="24" fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.65"/>
 </svg>
+
