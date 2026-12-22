@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/salahuddin-satti-308321147"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B0E14?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn" /></a>
-<a href="https://ssatti38.github.io/Whatever-Digi-Studio-Co/"><img src="https://img.shields.io/badge/Portfolio-Visit-0B0E14?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Portfolio" /></a>
+<a href="https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/"><img src="https://img.shields.io/badge/Portfolio-Visit-0B0E14?style=for-the-badge&logo=googlechrome&logoColor=A78BFA" alt="Portfolio" /></a>
 <a href="mailto:salahuddin.satti1798@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B0E14?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Dubai-UAE-0B0E14?style=for-the-badge&logo=googlemaps&logoColor=A78BFA" alt="Dubai, UAE" />
 
@@ -26,7 +26,7 @@ My work sits where digital and physical security meet: triaging alerts and analy
 - **Currently:** SOC Surveillance & Infrastructure Analyst at a confidential corporate site in Dubai (Oct 2023 – present)
 - **Background:** infrastructure security team leadership, IT support, and remote security supervision across the UAE, Pakistan, and the UK
 - **Languages:** English (C1) · Urdu / Punjabi (native)
-- **Portfolio:** [ssatti38.github.io](https://ssatti38.github.io/Whatever-Digi-Studio-Co/) · **Digital products:** [Gumroad](https://whateverdigistudioco.gumroad.com)
+- **Portfolio:** [ssatti38.github.io](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/) · **Digital products:** [Gumroad](https://whateverdigistudioco.gumroad.com)
 
 ## What I Do
 
@@ -113,7 +113,7 @@ My work sits where digital and physical security meet: triaging alerts and analy
 
 **Salahuddin Satti** · Dubai, UAE
 
-[LinkedIn](https://www.linkedin.com/in/salahuddin-satti-308321147) · [Portfolio](https://ssatti38.github.io/Whatever-Digi-Studio-Co/) · [Digital products](https://whateverdigistudioco.gumroad.com) · [salahuddin.satti1798@gmail.com](mailto:salahuddin.satti1798@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/salahuddin-satti-308321147) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/) · [Digital products](https://whateverdigistudioco.gumroad.com) · [salahuddin.satti1798@gmail.com](mailto:salahuddin.satti1798@gmail.com)
 
 <sub>Security operations, surveillance infrastructure, and practical automation — built in the open.</sub>
 
