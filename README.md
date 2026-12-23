@@ -14,7 +14,7 @@
 
 </div>
 
-> **Cybersecurity professional building practical security toolkits.** Start free: [Phishing Investigation Checklist](https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist) · Full library: [Gumroad store](https://whateverdigistudioco.gumroad.com) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
+> **SOC Analyst · Cybersecurity** — projects, labs & skills, building in public. [GitHub projects](https://github.com/SSatti38) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
 
 <img src="./assets/divider.svg" alt="" width="100%" />
 
@@ -27,7 +27,7 @@ My work sits where digital and physical security meet: triaging alerts and analy
 - **Currently:** SOC Surveillance & Infrastructure Analyst (Oct 2023 – present)
 - **Background:** infrastructure security team leadership, IT support, and remote security supervision across Pakistan and the UK
 - **Languages:** English (C1) · Urdu / Punjabi (native)
-- **Portfolio:** [ssatti38.github.io](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/) · **Digital products:** [Gumroad](https://whateverdigistudioco.gumroad.com)
+- **Portfolio:** [ssatti38.github.io](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
 
 ## What I Do
 
@@ -114,19 +114,17 @@ My work sits where digital and physical security meet: triaging alerts and analy
 
 **Salahuddin Satti** · SOC Analyst · Cybersecurity
 
-[LinkedIn](https://www.linkedin.com/in/salahuddin-satti-308321147) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/) · [Digital products](https://whateverdigistudioco.gumroad.com) · [salahuddin.satti1798@gmail.com](mailto:salahuddin.satti1798@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/salahuddin-satti-308321147) · [Portfolio](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/) · [salahuddin.satti1798@gmail.com](mailto:salahuddin.satti1798@gmail.com)
 
 <sub>Security operations, surveillance infrastructure, and practical automation — built in the open.</sub>
 
 </div>
 
-<!-- ssatti-funnel -->
 ---
 
-## 🛡️ More from Salahuddin Satti — SOC Analyst
+## 🛡️ More projects & skills
 
-- **Free:** [Phishing Investigation Checklist — 1-page SOC triage card](https://whateverdigistudioco.gumroad.com/l/free-phishing-investigation-checklist) ($0, instant download)
-- **Digital products:** [SOC toolkits, playbooks & bundles on Gumroad](https://whateverdigistudioco.gumroad.com) — the paid library goes deeper than the free checklist: full playbooks, templates, and AI-assisted SOC workflows.
+Cybersecurity projects, labs & skills — building in public.
+
+- **GitHub:** [@SSatti38](https://github.com/SSatti38)
 - **Portfolio:** [ssatti38.github.io/Salahuddin-Satti-Portfolio-IT](https://ssatti38.github.io/Salahuddin-Satti-Portfolio-IT/)
-- **GitHub:** [@SSatti38](https://github.com/SSatti38) · **LinkedIn:** [Salahuddin Satti](https://www.linkedin.com/in/salahuddin-satti-308321147)
-
